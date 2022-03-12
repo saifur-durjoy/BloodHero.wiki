@@ -1,7 +1,6 @@
 # Software Requirements Specification 
-**for**
-
-**Blood Hero**
+## for
+# Blood Hero
 
 ### Prepared by
 
