@@ -1,7 +1,7 @@
 # Software Requirements Specification
 
 #
-## For
+# For
 
 # Blood Hero
 
