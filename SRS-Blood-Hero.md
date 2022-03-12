@@ -11,49 +11,9 @@
 ![North-South-University-logo-03](https://user-images.githubusercontent.com/76803325/158012217-889011b1-f482-4992-b1ab-382ff5fb31e6.png)
 
 
-**North South University**
-
-**Software Engineering ( CSE - 327 )**
-
-**4 March 2022**
-
-**Submitted to Dr. Md Musfique Anwar**
-
-# Contents
-
-**Chapter 1 : Introduction**
-
-1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-
-1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-
-1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-
-1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-
-1.5 Risk Definition. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+**North South University** <br /> **Software Engineering ( CSE - 327 )** <br /> 4 **March 2022** <br /> **Submitted to Dr. Md Musfique Anwar**
 
 
-
-**Chapter 2 : Overall Description**
-
-2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-
-2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-
-2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-
-2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .7
-
-2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
-
-
-
-**Chapter 3 : Requirements**
-
-3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
-
-3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . 11
 
 # Chapter 1
 
