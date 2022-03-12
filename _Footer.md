@@ -1,5 +1,4 @@
 # Software Requirements Specification
-
 # For
 
 # Blood Hero
@@ -14,7 +13,7 @@
 
 ![](RackMultipart20220312-4-v7mjzn_html_3bb51d7b2b47313e.png)
 
-North South University
+**North South University
 
 Software Engineering ( CSE - 327 )
 
@@ -24,7 +23,7 @@ Submitted
 
 To
 
-Dr. Md Musfique Anwar
+Dr. Md Musfique Anwar**
 
 # Contents
 
@@ -40,7 +39,7 @@ Dr. Md Musfique Anwar
 
 1.5 Risk Definition. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
 
-![Shape1](RackMultipart20220312-4-v7mjzn_html_237499165a11f2b9.gif)
+
 
 **Chapter 2 : Overall Description**
 
@@ -54,7 +53,7 @@ Dr. Md Musfique Anwar
 
 2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
 
-![Shape2](RackMultipart20220312-4-v7mjzn_html_237499165a11f2b9.gif)
+
 
 **Chapter 3 : Requirements**
 
