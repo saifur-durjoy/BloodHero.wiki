@@ -11,19 +11,16 @@
 | Arfana Rahman | 1831172042 |
 | Saifur Rahman Durjoy | 1821891642 |
 
-![](RackMultipart20220312-4-v7mjzn_html_3bb51d7b2b47313e.png)
+![North-South-University-logo-03](https://user-images.githubusercontent.com/76803325/158012217-889011b1-f482-4992-b1ab-382ff5fb31e6.png)
 
-**North South University
 
-Software Engineering ( CSE - 327 )
+**North South University**
 
-4 March 2022
+**Software Engineering ( CSE - 327 )**
 
-Submitted
+**4 March 2022**
 
-To
-
-Dr. Md Musfique Anwar**
+**Submitted to Dr. Md Musfique Anwar**
 
 # Contents
 
