@@ -251,4 +251,4 @@ Safety Requirements :
 
 Error Handling :
 
-- This App can handle errors which will throw some exceptions without any loss to our data.to our data.
+- This App can handle errors which will throw some exceptions without any loss to our data.
