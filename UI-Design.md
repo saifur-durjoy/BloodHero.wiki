@@ -19,7 +19,6 @@
 ![Already Contacted Tab](https://user-images.githubusercontent.com/100462111/159172794-2ba8fae0-f916-41eb-9e49-742b516c0485.jpg)
 ## Profile Tab
 ![Profile Tab](https://user-images.githubusercontent.com/100462111/159172801-bfb0da39-f51a-4f5b-a391-f8eb4915a33d.jpg)
-e Tab
 ## Donor Homepage
 ![Donor Homepage ](https://user-images.githubusercontent.com/100462111/159172807-15c56e47-c513-4a2a-99de-2cbb8c4bda24.jpg)
 ## Sidebar for Donor 
@@ -27,7 +26,6 @@ e Tab
 ## Donation Request Received Tab
 ![Donation Request ](https://user-images.githubusercontent.com/100462111/159172817-f60ae8d2-4b08-43ff-a856-3e597229baae.jpg)
 ## Notifications Tab
-![Nots Tab](https://user-images.githubusercontent.com/100462111/159172827-9e4fb3a0-ae81-44e6-85be-7939d363b612.jpg)
-
+<img src="https://user-images.githubusercontent.com/100462111/159172827-9e4fb3a0-ae81-44e6-85be-7939d363b612.jpg" width="100" height="100">
 
 
