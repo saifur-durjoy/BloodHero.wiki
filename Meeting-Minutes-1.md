@@ -18,7 +18,7 @@
 
 | Action  | Allocated team member(s) | Deadline  | 
 | ------------- | :---:| ------------- |
-| Research Coding Standards  |     AK, AR    | 17/03/2022 |
+| Research Coding Standards  |     SD, AR    | 17/03/2022 |
 | Documentation Tool  |      SD, AK     | 20/03/2022  |
 
 
